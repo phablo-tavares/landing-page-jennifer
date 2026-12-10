@@ -103,7 +103,7 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .where{margin-top:20px;font-size:.92rem;color:var(--muted)}
 
 /* moldura 9:16 com cantos de enquadramento */
-.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.gal{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px}
 .gal figure{margin:0;position:relative;aspect-ratio:9/16;background:var(--accent-soft);border:1px solid var(--line);overflow:hidden}
 .gal img,.gal video{width:100%;height:100%;object-fit:cover;display:block}
 .quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px;max-width:780px}
@@ -112,7 +112,8 @@ a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(-
 .quote p{font-family:var(--display);font-size:1.05rem;line-height:1.45;font-weight:600;letter-spacing:-0.01em}
 .quote cite{display:block;margin-top:18px;font-style:normal;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700}
 .gal-cap{margin-top:16px;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);font-weight:700}
-@media (max-width:560px){.gal{grid-template-columns:repeat(2,1fr);gap:8px}}
+@media (max-width:860px){.gal{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.gal{gap:8px}}
 
 .kicker{font-family:var(--display);font-weight:800;font-size:clamp(1.4rem,3vw,1.9rem);line-height:1.15;letter-spacing:-0.02em;max-width:17em}
 
@@ -199,13 +200,11 @@ footer a:hover{color:var(--accent)}
   <div class="wrap">
     <span class="eyebrow"><span class="dot"></span>Portfólio</span>
     <h2 style="margin-top:16px">Um pouco do que eu já produzi.</h2>
-    <p style="margin-top:14px;max-width:60ch">Campanhas, conteúdo e bastidores &mdash; moda, gastronomia, beleza e varejo.</p>
+    <p style="margin-top:14px;max-width:60ch">Campanhas, conteúdo e bastidores &mdash; moda, beleza, produto e varejo.</p>
     <div class="gal">
-      <figure><video src="pf-moda.mp4" poster="pf-moda-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Campanha de moda: bolsa e calçado em cenário colorido"></video></figure>
       <figure><video src="pf-garoto.mp4" poster="pf-garoto-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Bastidores da inauguração de uma loja Garoto: reposição de chocolates e o letreiro da marca"></video></figure>
       <figure><video src="pf-nathanael.mp4" poster="pf-nathanael-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Ensaio de moda masculina em um encontro de carros antigos"></video></figure>
       <figure><video src="pf-unboxing.mp4" poster="pf-unboxing-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Abertura de uma caixa de café da manhã artesanal de Dia dos Pais"></video></figure>
-      <figure><video src="pf-galinhas.mp4" poster="pf-galinhas-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Ambiente e prato de um restaurante"></video></figure>
       <figure><video src="pf-lolla.mp4" poster="pf-lolla-poster.webp" autoplay muted loop playsinline preload="metadata" aria-label="Linha de cosméticos artesanais: pote de esfoliante e aplicação do creme na pele"></video></figure>
     </div>
     <p class="gal-cap">Captação e edição: JF Studio</p>
